@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "routes": [
+    {
+      "src": "^/assets/(.*)$",
+      "dest": "/static-export/assets/$1"
+    },
+    {
+      "src": "^/(favicon\\.ico|robots\\.txt|placeholder\\.svg|.*\\.mp4)$",
+      "dest": "/static-export/$1"
+    },
+    {
+      "src": "^/.*$",
+      "dest": "/static-export/index.html"
+    }
+  ]
+}
